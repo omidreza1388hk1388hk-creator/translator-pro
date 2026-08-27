@@ -1,0 +1,7 @@
+<resources>
+    <color name="brand_primary">#3D5AFE</color>
+    <color name="brand_primary_dark">#1E3A8A</color>
+    <color name="brand_secondary">#00BFA5</color>
+    <color name="surface_light">#FAFAFC</color>
+    <color name="surface_dark">#121218</color>
+</resources>

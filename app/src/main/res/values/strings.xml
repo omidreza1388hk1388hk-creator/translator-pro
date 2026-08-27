@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">مترجم زبان</string>
+    <string name="hint_input">متن را وارد کنید…</string>
+    <string name="btn_translate">ترجمه</string>
+    <string name="btn_copy">کپی</string>
+    <string name="btn_share">اشتراک‌گذاری</string>
+    <string name="btn_clear">پاک کردن</string>
+    <string name="tab_history">تاریخچه</string>
+    <string name="tab_favorites">علاقه‌مندی‌ها</string>
+    <string name="network_error">ارتباط با سرویس ترجمه برقرار نشد. متن شما حفظ شد.</string>
+    <string name="pin_title">ورود</string>
+    <string name="pin_subtitle">کد PIN را وارد کنید</string>
+    <string name="pin_wrong">کد اشتباه است</string>
+    <string name="pin_locked">تعداد تلاش‌ها زیاد بود. کمی صبر کنید.</string>
+    <string name="biometric_prompt_title">تایید هویت</string>
+    <string name="biometric_prompt_subtitle">برای ادامه هویت خود را تایید کنید</string>
+    <string name="private_section_title">برنامه‌های محافظت‌شده</string>
+    <string name="private_section_explain">اندروید و Samsung One UI اجازه نمی‌دهند یک اپ معمولی، اپ دیگری را از لانچر مخفی یا کنترل کند. راه رسمی و واقعی «Secure Folder» سامسونگ است. لیست زیر فقط برای انتخاب و راهنمایی شماست.</string>
+    <string name="open_secure_folder">باز کردن Secure Folder</string>
+    <string name="open_secure_folder_settings">تنظیمات Secure Folder</string>
+    <string name="mark_for_secure_folder">علامت‌گذاری برای انتقال به Secure Folder</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- کارت دوم (پس‌زمینه، بژ) -->
+    <path
+        android:fillColor="#DCD3C4"
+        android:pathData="M50,42 L84,42 A8,8 0 0,1 92,50 L92,76 A8,8 0 0,1 84,84 L50,84 A8,8 0 0,1 42,76 L42,50 A8,8 0 0,1 50,42 Z"/>
+    <!-- حرف/نماد زبان دوم: خط موجی ساده به‌جای کاراکتر واقعی -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B5346"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M58,58 L78,58 M68,58 L68,76 M60,76 C64,70 72,70 76,76"/>
+    <!-- کارت اول (جلو، آبی) -->
+    <path
+        android:fillColor="#2F6FED"
+        android:pathData="M24,24 L58,24 A8,8 0 0,1 66,32 L66,58 A8,8 0 0,1 58,66 L24,66 A8,8 0 0,1 16,58 L16,32 A8,8 0 0,1 24,24 Z"/>
+    <!-- حرف A -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,32 L30,58 L34.4,58 L36.7,52.4 L45.3,52.4 L47.6,58 L52,58 L41,32 Z M41,39.5 L44,48.4 L38,48.4 Z"/>
+    <!-- فلش تبدیل بین دو کارت -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2F6FED"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M66,44 L84,44 M78,38 L84,44 L78,50"/>
+</vector>
